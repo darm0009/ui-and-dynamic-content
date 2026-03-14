@@ -1,0 +1,122 @@
+/* General reset and font setup */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+/* Main App Container */
+.app-container {
+    /* Fallback color if the image isn't found */
+    background-color: #3b1d0a; 
+    /* Replace with your actual wood background image path */
+    background-image: url(../img/wood.jpg); 
+    background-size: cover;
+    width: 400px;
+    min-height: 700px;
+    padding: 40px;
+    color: #f7ebd3; /* Light cream color matching the mockup text */
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* Typography */
+h1 {
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    font-size: 3rem;
+    line-height: 1.1;
+    letter-spacing: 2px;
+    margin: 20px 0;
+    text-transform: uppercase;
+}
+
+.subtitle {
+    font-weight: bold;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+/* Input and Button */
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+    font-size: 0.9rem;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background-color: #a4c5e3; /* Light blue from mockup */
+    color: #333;
+    font-weight: bold;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #8ab0d4;
+}
+
+/* Feedback Message */
+.feedback {
+    color: #ff6b6b; /* Red text for error visibility */
+    font-size: 0.85rem;
+    min-height: 20px;
+}
+
+/* The Grocery List */
+ul {
+    list-style-type: none;
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+li {
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(247, 235, 211, 0.2);
+    font-size: 0.95rem;
+    font-weight: bold;
+}
+
+/* Adds the little ">" arrow before each list item */
+li::before {
+    content: "> ";
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+/* Social Footer */
+.social-footer {
+    border-top: 1px dotted rgba(247, 235, 211, 0.3);
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-weight: bold;
+    color: #a4c5e3;
+}
+
+#basket-icon {
+    width: 120px;
+    height: auto;
+}
